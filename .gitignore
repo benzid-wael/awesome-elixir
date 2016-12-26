@@ -1,3 +1,5 @@
 .idea
 _build
 deps
+config.bat
+node_modules
